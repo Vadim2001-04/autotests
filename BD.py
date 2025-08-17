@@ -24,3 +24,4 @@ with psycopg2.connect(
         conn.commit()
 conn.commit()
 print(result)
+8
